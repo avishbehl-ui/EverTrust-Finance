@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Evertrust Finance — Apply Now</title>
+  <!-- Tailwind Play CDN for quick prototyping (no build step) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --teal-1: #0e72a7;
+      --teal-2: #2bb39b;
+      --card-bg: #ffffff;
+    }
+    .hero-gradient{
+      background: linear-gradient(135deg,var(--teal-1) 0%, var(--teal-2) 100%);
+    }
+    .card-shadow{
+      box-shadow: 0 12px 30px rgba(2,6,23,0.12);
+    }
+    .primary-btn{
+      background: linear-gradient(180deg,#2b73d6,#1a5fc1);
+    }
+    .primary-btn-green{
+      background: linear-gradient(180deg,#2cc07f,#1ea56a);
+    }
+    .hero-title{
+      font-weight: 800;
+      line-height: 1.02;
+    }
+    @media (min-width:768px){
+      .hero-title{font-size:3.25rem}
+    }
+    @media (max-width:767px){
+      .hero-title{font-size:2rem}
+    }
+    input:focus, select:focus, textarea:focus{outline: none; box-shadow: 0 0 0 3px rgba(43,114,214,0.12);}
+  </style>
+</head>
+<body class="antialiased text-slate-800">
+  <!-- HERO -->
+  <header class="hero-gradient text-white py-8 md:py-12">
+    <div class="max-w-6xl mx-auto px-4 md:flex md:items-center md:justify-between">
+      <div class="flex items-center gap-3">
+        <!-- Logo placeholder -->
+        <div class="bg-slate-900 rounded p-2 inline-block">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="4" fill="#08283a"/><path d="M6 15l3-3 3 3 6-6" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="font-semibold">EVERTRUST</div>
+          <div class="text-xs opacity-80">FINANCE</div>
+        </div>
+      </div>
+      <a href="#form" class="hidden md:inline-block py-3 px-5 rounded-lg bg-blue-600 hover:bg-blue-700 font-semibold drop-shadow-md">APPLY NOW</a>
+    </div>
+
+    <!-- Hero content -->
+    <div class="max-w-6xl mx-auto px-4 mt-8 md:mt-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <!-- left text + form -->
+        <div>
+          <h1 class="hero-title text-3xl md:text-5xl">Get Approved for<br class="hidden md:block"> Your Loan in Minutes!</h1>
+          <p class="mt-4 text-lg md:text-xl opacity-90 max-w-xl">Fast approvals, flexible terms, and low rates tailored to you.</p>
+
+          <!-- compact form for mobile -->
+          <div id="form" class="mt-6 md:mt-10 max-w-md bg-white rounded-2xl p-6 card-shadow">
+            <form id="loanForm" class="space-y-3" autocomplete="off">
+              <input name="name" required type="text" placeholder="Name" class="w-full border border-slate-200 rounded-lg px-4 py-3 placeholder-slate-400" />
+              <input name="phone" required type="tel" placeholder="Phone" class="w-full border border-slate-200 rounded-lg px-4 py-3 placeholder-slate-400" />
+              <input name="loanAmount" required type="text" placeholder="Loan Amount" class="w-full border border-slate-200 rounded-lg px-4 py-3 placeholder-slate-400" />
+
+              <div class="grid grid-cols-2 gap-3">
+                <select name="loanType" required class="border border-slate-200 rounded-lg px-3 py-3">
+                  <option value="">Loan Type</option>
+                  <option>Personal Loan</option>
+                  <option>Home Loan</option>
+                  <option>Auto Loan</option>
+                </select>
+                <select name="state" required class="border border-slate-200 rounded-lg px-3 py-3">
+                  <option value="">State</option>
+                  <option>California</option>
+                  <option>Texas</option>
+                  <option>Florida</option>
+                </select>
+              </div>
+
+              <input name="bankName" type="text" placeholder="Bank Name" class="w-full border border-slate-200 rounded-lg px-4 py-3 placeholder-slate-400" />
+
+              <button type="submit" class="w-full py-3 rounded-lg text-white font-bold primary-btn">APPLY NOW</button>
+
+              <div class="flex items-center justify-between text-sm text-slate-600 mt-2">
+                <div class="flex items-center gap-2">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 1v11" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 21H3" stroke="#334155" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>SSL Secure</span>
+                </div>
+                <div class="text-xs">Trusted by 10,000+ customers</div>
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+        <!-- hero image / family -->
+        <div class="hidden md:block">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=6a6a6f7f3b3a5a0c7b3" alt="family" class="rounded-xl shadow-lg" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- WHY CHOOSE -->
+  <section class="max-w-6xl mx-auto px-4 py-10">
+    <h2 class="text-3xl font-bold text-slate-900 mb-6">Why Choose Evertrust Finance?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-lg card-shadow">
+        <div class="text-3xl mb-4">⏱️</div>
+        <h3 class="font-semibold text-lg">Fast Processing</h3>
+        <p class="mt-2 text-slate-600">Get funds as soon as the next business day.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg card-shadow">
+        <div class="text-3xl mb-4">💵</div>
+        <h3 class="font-semibold text-lg">Flexible Repayment</h3>
+        <p class="mt-2 text-slate-600">Customized repayment options to suit your needs.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg card-shadow">
+        <div class="text-3xl mb-4">📊</div>
+        <h3 class="font-semibold text-lg">Competitive Rates</h3>
+        <p class="mt-2 text-slate-600">Lower rates for excellent credit scores.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="max-w-6xl mx-auto px-4 py-10">
+    <div class="bg-white rounded-2xl p-6 md:flex card-shadow">
+      <div class="md:w-1/2">
+        <h3 class="text-xl font-bold">How It Works</h3>
+        <ol class="mt-4 space-y-4 text-slate-700">
+          <li><strong>1. Apply Online</strong> — Complete our quick and easy application form.</li>
+          <li><strong>2. Get Approved</strong> — Get a decision on your application within minutes.</li>
+          <li><strong>3. Receive Funds</strong> — Funds deposited directly into your bank account.</li>
+        </ol>
+      </div>
+      <div class="md:w-1/2 mt-6 md:mt-0 flex items-center justify-center">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=2a0c4a1f3d3f6b7d9a" alt="couple laptop" class="rounded-xl w-full max-w-sm" />
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS + FAQ -->
+  <section class="max-w-6xl mx-auto px-4 py-10">
+    <h3 class="text-3xl font-bold mb-6">What Our Customers Say</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-lg p-6 card-shadow">
+        <div class="w-20 h-20 rounded-full overflow-hidden mx-auto">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=6a6a6f7f3b3a5a0c7b3" alt="person" class="w-full h-full object-cover" />
+        </div>
+        <p class="mt-4 text-slate-700">The application process was straightforward and fast. I received the funds within a few days.</p>
+      </div>
+      <div class="bg-white rounded-lg p-6 card-shadow">
+        <div class="w-20 h-20 rounded-full overflow-hidden mx-auto">
+          <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=1f8a7f2c3e3a7c5e9b" alt="person2" class="w-full h-full object-cover" />
+        </div>
+        <p class="mt-4 text-slate-700">Customer service was excellent. The loan terms were clear and flexible.</p>
+      </div>
+    </div>
+
+    <div class="mt-10 bg-white rounded-2xl p-6 card-shadow">
+      <h4 class="text-2xl font-bold">Frequently Asked Questions</h4>
+      <div class="mt-4 space-y-4">
+        <details class="p-4 border border-slate-100 rounded">
+          <summary class="font-semibold">What types of loans do you offer?</summary>
+          <p class="mt-2 text-slate-600">Personal, home, and auto loans.</p>
+        </details>
+        <details class="p-4 border border-slate-100 rounded">
+          <summary class="font-semibold">What are the eligibility criteria?</summary>
+          <p class="mt-2 text-slate-600">Basic credit check and identity verification.</p>
+        </details>
+        <details class="p-4 border border-slate-100 rounded">
+          <summary class="font-semibold">How do I apply for a loan?</summary>
+          <p class="mt-2 text-slate-600">Fill the form on this page and our team will contact you.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gradient-to-r from-slate-900 to-slate-800 text-white py-8">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="bg-white rounded p-2 inline-block text-slate-900">
+          e
+        </div>
+        <div>
+          <div class="font-semibold">Evertrust</div>
+          <div class="text-xs opacity-80">Finance</div>
+        </div>
+      </div>
+      <nav class="mt-4 md:mt-0 space-x-6">
+        <a class="opacity-90" href="#">About</a>
+        <a class="opacity-90" href="#">Privacy Policy</a>
+        <a class="opacity-90" href="#">Terms of Service</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    /*
+      IMPORTANT:
+      The API_ENDPOINT below is set to the Apps Script Web App URL you provided.
+      If you ever change the Apps Script deployment, update this value.
+    */
+    const API_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzdyahvaDhr-dlxNh77rRpK_sU5AG7-cIpHSyBsSGZ6Lx1f8LaraYFlI8Pb55pt2v1YrA/exec';
+
+    const form = document.getElementById('loanForm');
+    form.addEventListener('submit', async function(e){
+      e.preventDefault();
+      const fd = new FormData(form);
+      const payload = {
+        name: fd.get('name') || '',
+        phone: fd.get('phone') || '',
+        loanAmount: fd.get('loanAmount') || '',
+        loanType: fd.get('loanType') || '',
+        state: fd.get('state') || '',
+        bankName: fd.get('bankName') || ''
+      };
+
+      if(!payload.name || !payload.phone){
+        alert('Please enter your name and phone.');
+        return;
+      }
+
+      try{
+        const res = await fetch(API_ENDPOINT, {
+          method: 'POST',
+          body: JSON.stringify(payload),
+          headers: {
+            'Content-Type': 'application/json'
+          }
+        });
+        if(!res.ok) throw new Error('Network response was not ok');
+        const json = await res.json();
+        if(json.result === 'success' || json.status === 'success'){
+          alert('Thanks — your application has been submitted.');
+          form.reset();
+        } else {
+          alert('Submission saved.');
+          form.reset();
+        }
+      }catch(err){
+        console.error(err);
+        alert('Submission failed — please try again.');
+      }
+    });
+  </script>
+</body>
+</html>
